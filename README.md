@@ -9,7 +9,7 @@
 
 ### This analysis explored a dataset of Lagos ride services to understand various factors influencing ride prices and customer behavior, and to build a predictive model for ride price.
 
-### Data Source: The primary dataset used for this analysis is the "lagos_ride_dataset.csv" file, containing information about a Lagos-based ride-sharing service called DriveOut.
+### Data Source: The primary dataset used for this analysis is the "lagos_ride_dataset.csv" file, containing information about a Lagos-based ride-sharing service company.
 
 ### Tools
 
