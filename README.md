@@ -9,7 +9,7 @@
 
 ### This analysis explored a dataset of Lagos ride services to understand various factors influencing ride prices and customer behavior, and to build a predictive model for ride price.
 
-### Data Source: The primary dataset used for this analysis is the "lagos_ride_dataset.csv" file, containing information about lagos ride.
+### Data Source: The primary dataset used for this analysis is the "lagos_ride_dataset.csv" file, containing information about a Lagos-based ride-sharing service called DriveOut.
 
 ### Tools
 
@@ -79,3 +79,6 @@ Based on the evaluation metrics, the CatBoost Regressor model achieved the lowes
 ### Conclusion
 
 The analysis successfully identified key factors influencing ride prices and built a predictive model using CatBoost Regressor. The model shows good performance.
+
+### Link to full analysis on googlecolab
+https://colab.research.google.com/drive/1D98BfuJm7AHKLcC8VF_uvfKvEgCOLj5i#
